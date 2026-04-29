@@ -15,3 +15,6 @@ Email sent successfully
 Script started
 Email sent successfully
 2026-04-28 19:47:39.796752 - Script started
+Script started
+Email sent successfully
+2026-04-29 18:57:43.373193 - Script started
